@@ -1,0 +1,8 @@
+11:30:07,444 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)igger - [TestNG] Running:
+  N:\Testing\OpenCart\master.xml
+
+11:30:10,225 [main] INFO  testCases.TC_001_RegistarationPage_Test.RegistarationData(TC_001_RegistarationPage_Test.java:17)igger -  ***** Started TC_001_RegistarationPage Execution ****** 
+11:30:10,364 [main] INFO  testCases.TC_001_RegistarationPage_Test.RegistarationData(TC_001_RegistarationPage_Test.java:20)igger - Clicked on Account link
+11:30:11,006 [main] INFO  testCases.TC_001_RegistarationPage_Test.RegistarationData(TC_001_RegistarationPage_Test.java:22)igger - Clicked on Regesration link
+11:30:12,619 [main] INFO  testCases.TC_001_RegistarationPage_Test.RegistarationData(TC_001_RegistarationPage_Test.java:33)igger - Capturing success Msg...
+11:30:12,676 [main] INFO  testCases.TC_001_RegistarationPage_Test.RegistarationData(TC_001_RegistarationPage_Test.java:43)igger - **** Finished TC_001_RegistarationPage Execution ******

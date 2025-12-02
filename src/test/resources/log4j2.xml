@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="INFO">
+<properties>
+<Property name="basePath">./logs</Property>
+</properties>
+
+  <Appenders>
+    <Console name="console" target="SYSTEM_OUT">
+    <PatternLayout pattern="%d{HH:mm:ss,SSS} [%t] %-5level %ligger{36} - %msg%n"/>
+    </Console>
+  
+  
+   <RollingFile name="file" fileName="logs/Test.log" filePattern="logs/Test-%d{yyyy-mm-dd}.log"> 
+      <PatternLayout pattern="%d{HH:mm:ss,SSS} [%t] %-5level %ligger{36} - %msg%n"/>
+      
+      <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+    </RollingFile>
+</Appenders>
+  <Loggers>
+   
+    <Root level="Off">
+     <!-- <AppenderRef ref="console"/> --> 
+       <AppenderRef ref="file"/>
+    </Root>
+  </Loggers>
+
+</Configuration>
+
+

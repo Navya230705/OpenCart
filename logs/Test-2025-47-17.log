@@ -1,0 +1,23 @@
+13:47:23,234 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)igger - [TestNG] Running:
+  N:\Testing\OpenCart\master.xml
+
+13:47:30,145 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:18)igger - *****TC_003_LoginDDT Started*****
+13:47:30,145 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:20)igger - ****Entered into Homepage ****
+13:47:30,913 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:24)igger - ****Entering Login detiles ****
+13:47:32,964 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:67)igger - ****Finished TC_003_LoginDDT*****
+13:47:32,979 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:18)igger - *****TC_003_LoginDDT Started*****
+13:47:32,982 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:20)igger - ****Entered into Homepage ****
+13:47:33,433 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:24)igger - ****Entering Login detiles ****
+13:47:39,343 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:67)igger - ****Finished TC_003_LoginDDT*****
+13:47:39,343 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:18)igger - *****TC_003_LoginDDT Started*****
+13:47:39,343 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:20)igger - ****Entered into Homepage ****
+13:47:39,755 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:24)igger - ****Entering Login detiles ****
+13:47:45,678 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:67)igger - ****Finished TC_003_LoginDDT*****
+13:47:45,678 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:18)igger - *****TC_003_LoginDDT Started*****
+13:47:45,678 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:20)igger - ****Entered into Homepage ****
+13:47:46,108 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:24)igger - ****Entering Login detiles ****
+13:47:52,079 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:67)igger - ****Finished TC_003_LoginDDT*****
+13:47:52,079 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:18)igger - *****TC_003_LoginDDT Started*****
+13:47:52,079 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:20)igger - ****Entered into Homepage ****
+13:47:52,494 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:24)igger - ****Entering Login detiles ****
+13:47:53,579 [main] INFO  testCases.TC_003_LoginDDT.verify_loginddt(TC_003_LoginDDT.java:67)igger - ****Finished TC_003_LoginDDT*****

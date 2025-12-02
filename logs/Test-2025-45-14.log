@@ -1,0 +1,5 @@
+12:45:26,569 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)igger - [TestNG] Running:
+  N:\Testing\OpenCart\master.xml
+
+12:45:29,822 [main] INFO  testCases.TC_002_LoginPage_Test.LoginData(TC_002_LoginPage_Test.java:15)igger - ****Tc_001_LoginPageTest Execution Started ****
+12:45:29,822 [main] INFO  testCases.TC_002_LoginPage_Test.LoginData(TC_002_LoginPage_Test.java:17)igger - ****Entered into Homepage ****
